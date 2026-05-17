@@ -1,0 +1,14 @@
+[CORRECT] TRUE: negative | PRED: negative
+Message: My refund is still pending and this experience is frustrating.
+
+[CORRECT] TRUE: neutral | PRED: neutral
+Message: Can someone explain the difference between the plans?
+
+[CORRECT] TRUE: positive | PRED: positive
+Message: The installation was completed on time and everything works perfectly.
+
+[CORRECT] TRUE: positive | PRED: positive
+Message: The dashboard is working well and I am happy with the service.
+
+[CORRECT] TRUE: negative | PRED: negative
+Message: The internet speed is slow and customer care is not helping.

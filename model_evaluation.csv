@@ -1,0 +1,4 @@
+Model,Vectorization,Test Accuracy,Macro F1
+Naive Bayes + BoW,Bag of Words,0.90,0.89
+Logistic Regression + TF-IDF,TF-IDF (1-2 grams),0.93,0.92
+MLP Dense NN + TF-IDF,TF-IDF (1-2 grams),0.94,0.93
